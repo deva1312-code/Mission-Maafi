@@ -1,0 +1,449 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #ffe4ec,
+        #f3e8ff,
+        #fff4df,
+        #ffe4ec
+    );
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    font-family: 'Nunito', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+/* Main Card */
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 550px;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 35px 30px;
+    border-radius: 30px;
+    border: 2px solid white;
+    box-shadow: 0 20px 60px rgba(160, 80, 120, 0.15);
+    backdrop-filter: blur(15px);
+    text-align: center;
+}
+
+/* Page Transitions */
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+    animation: pageEnter 0.8s ease;
+}
+
+/* Headings and Text */
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #c75c87;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 15px 0 20px;
+}
+
+h2 {
+    color: #c75c87;
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+p {
+    color: #76566b;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+/* Animated Characters */
+
+.character {
+    font-size: 95px;
+    margin: 15px 0;
+    animation: bounce 2.5s ease-in-out infinite;
+    filter: drop-shadow(0 8px 8px #dca7bb55);
+}
+
+/* Buttons */
+
+button {
+    border: none;
+    outline: none;
+    background: linear-gradient(
+        135deg,
+        #ee8eae,
+        #ce6b98
+    );
+    color: white;
+    padding: 15px 28px;
+    border-radius: 35px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 22px;
+    box-shadow: 0 7px 20px #dc85aa55;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 10px 25px #dc85aa77;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible {
+    outline: 3px solid #9765b5;
+    outline-offset: 4px;
+}
+
+.secondary {
+    background: #f0e5fa;
+    color: #9765b5;
+    box-shadow: none;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Video Player */
+
+video {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background: #fff5f8;
+    border: 6px solid white;
+    border-radius: 22px;
+    margin: 20px 0 5px;
+    box-shadow: 0 8px 25px #dca7bb44;
+}
+
+/* Sunday Ride Timeline */
+
+.timeline {
+    position: relative;
+    margin: 30px 0;
+    padding-left: 25px;
+    border-left: 3px dashed #e6a0bb;
+    text-align: left;
+}
+
+.memory {
+    position: relative;
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #f7efff
+    );
+    padding: 17px 20px;
+    margin: 18px 0;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 800;
+    color: #98647f;
+    box-shadow: 0 4px 12px #dca7bb22;
+    transition: transform 0.3s ease;
+}
+
+.memory::before {
+    content: '';
+    position: absolute;
+    left: -33px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 13px;
+    height: 13px;
+    background: #e48eaf;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.memory:hover {
+    transform: translateX(5px);
+}
+
+/* Apology Envelope */
+
+.envelope {
+    font-size: 120px;
+    cursor: pointer;
+    margin: 20px 0;
+    animation: envelopeShake 2.5s infinite;
+    transition: transform 0.3s;
+}
+
+.envelope:hover {
+    scale: 1.15;
+}
+
+#letterHint {
+    font-size: 14px;
+    color: #a98099;
+}
+
+/* Maafinama Letter */
+
+.letter {
+    position: relative;
+    background: #fffbef;
+    border: 2px dashed #d9b5a0;
+    border-radius: 12px;
+    padding: 28px 22px;
+    margin-top: 20px;
+    text-align: left;
+    box-shadow: 0 8px 20px #c4a38b22;
+    animation: letterOpen 0.9s ease;
+}
+
+.letter h2 {
+    font-family: 'Pacifico', cursive;
+    font-weight: 400;
+    text-align: center;
+}
+
+.letter p {
+    color: #795d50;
+    font-size: 16px;
+    line-height: 1.9;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.letter button {
+    display: block;
+    margin: 25px auto 0;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Forgiveness Response */
+
+#response {
+    margin-top: 25px;
+    color: #a5759a;
+    font-weight: 700;
+}
+
+/* Floating Background Elements */
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    opacity: 0.7;
+}
+
+/* Animations */
+
+@keyframes gradientBG {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-14px);
+    }
+}
+
+@keyframes envelopeShake {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-8deg);
+    }
+
+    75% {
+        transform: rotate(8deg);
+    }
+}
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-115vh) rotate(180deg);
+        opacity: 0;
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 25px 18px;
+        border-radius: 25px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .character {
+        font-size: 80px;
+    }
+
+    .envelope {
+        font-size: 95px;
+    }
+
+    button {
+        padding: 13px 22px;
+        font-size: 15px;
+    }
+
+    .letter {
+        padding: 20px 15px;
+    }
+
+    video {
+        max-height: 350px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition: none !important;
+    }
+}
+.popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(6px);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.popup-card {
+    background: #fff5fa;
+    padding: 35px 25px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    border: 3px solid white;
+    box-shadow: 0 15px 50px #00000022;
+    animation: popupEnter 0.4s ease;
+}
+
+.popup-emoji {
+    font-size: 90px;
+    animation: bounce 1.5s infinite;
+}
+
+.popup-card h2 {
+    font-family: 'Pacifico', cursive;
+    color: #c75c87;
+}
+
+.popup-card p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@keyframes popupEnter {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+} 

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maafi Chahta Hoon, Devi Ji 🙏🏻</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hearts"></div>
+
+    <main class="container">
+
+        <!-- Screen 1: Welcome -->
+        <section class="page active">
+
+            <div class="character">🥺</div>
+
+            <h1>Madam Jiiii!</h1>
+
+            <p>Gussa thoda side mein rakho...</p>
+            <p>Aapke iss Admirer dost ko kuch kehna hai.</p>
+
+            <button onclick="nextPage()">
+                Kya kehna hai? 🙄
+            </button>
+
+        </section>
+
+        <!-- Screen 2: First Video -->
+        <section class="page">
+
+            <h1>Yaad Hai Woh Sunday? 🏍️</h1>
+
+            <p>Kya mast din tha yaar!</p>
+
+         <video controls playsinline preload="metadata">
+            <source src="./videos/video1.mp4" type="video/mp4">
+         </video>
+
+            <button onclick="nextPage()">
+                Aage bhi dekho Madam Ji
+            </button>
+
+        </section>
+
+        <!-- Screen 3: Sunday Memories -->
+        <section class="page">
+
+            <div class="character">🏍️</div>
+
+            <h1>Our Legendary Sunday</h1>
+
+            <p>Ek Sunday, itni saari memories!</p>
+
+            <div class="timeline">
+
+                <div class="memory">
+                    🏛️ Humayun's Tomb
+                </div>
+
+                <div class="memory">
+                    🗼 Qutub Minar
+                </div>
+
+                <div class="memory">
+                    😋 Delhi Ke Sholay
+                </div>
+
+                <div class="memory">
+                    🍽️ Dinner at CP
+                </div>
+
+                <div class="memory">
+                    🧇 Belgian Waffle
+                </div>
+
+            </div>
+
+            <p>
+                Aur sabse important,
+                aapke saath itni saari masti
+                aur hasi mazaak!
+            </p>
+
+            <p>
+                Merko hamesa yaad rahe 29th November 2026
+                sunday the day out with you.
+            </p>
+
+            <button onclick="nextPage()">
+                Lekin ek gadbad ho gayi... 🥲
+            </button>
+
+        </section>
+
+        <!-- Screen 4: Apology Letter -->
+        <section class="page">
+
+            <h1>Official Maafinama 📜</h1>
+
+            <div class="envelope" onclick="openLetter()">
+                💌
+            </div>
+
+            <p id="letterHint">
+                Devi Ji, kripya patra kholein.
+            </p>
+
+            <div id="letter" class="letter hidden">
+
+                <h2> Devi ji,</h2>
+
+                <p>
+                    Sabse pehle toh haath jod kar
+                    maafi chahta hoon. 🙏🏻
+                </p>
+
+                <p>
+                    Woh Sunday ki ride mere liye bhi
+                    utni hi special thi jitni aapke liye.
+                    Mujhe genuinely bahut maza aaya tha.
+                </p>
+
+                <p>
+                    Lekin baaton baaton mein mere muh se
+                    nikal gaya ki "Aapko bike par itna
+                    ghumaya."
+                </p>
+
+                <p>
+                    Mera bilkul bhi intention aapko
+                    ginwane ka ya ehsaan jatane ka nahi tha.
+                    
+                </p>
+
+                 
+                <p>
+                    Aur jab aapne bola ki ab kabhi
+                    mere saath nahi jaogi, tab laga
+                    ki bhai, muh kholne se pehle
+                    dimaag laga lena chahiye tha.
+                </p>
+
+                <p>
+                    Mazaak apni jagah hai, lekin meri
+                    wajah se aapko bura laga,
+                    uske liye genuinely sorry.
+                </p>
+
+
+                <p>
+                    Aap meri bahut achhi dost ho,
+                    aur main nahi chahta ki meri ek
+                    stupid si baat ki wajah se
+                    hamari aage ki bike ride karab ho.
+                </p>
+
+                <p>
+                    Aage se bolne se pehle
+                    thoda dimaag use karunga.
+                    Pakka koshish karunga! 🥲
+                </p>
+
+                <p> Next bike ride apke aane baad raat ko 
+                    chai pilne chalenge apko chalna padega.
+                    Bina Passanger Princess ke Bike kya kaam 
+                    ki.  
+                </p>
+
+                <h2>Sorryyyy, Devi Jiiii! 🙏🏻</h2>
+
+                <p>
+                    Aapka Admirer aur thoda bewakoof dost.
+                </p>
+
+                <button onclick="nextPage()">
+                    Ek aur surprise hai
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Screen 5: Second Video -->
+        <section class="page">
+
+            <h1>Gussa Kam Hua Kya? 🥺</h1>
+
+            <p>Ek last koshish meri taraf se...</p>
+
+            <video controls playsinline preload="metadata">
+              <source src="./videos/video2.mp4" type="video/mp4">
+            </video>
+
+            <button onclick="nextPage()">
+                Chalo aage
+            </button>
+
+        </section>
+
+        <!-- Screen 6: Forgiveness -->
+        <section class="page" id="forgivenessPage">
+
+            <div class="character">🙇🏻‍♂️</div>
+
+            <h1>Hey Devi Ji!</h1>
+
+            <p>
+             Kya aap apne iss Admirer dost ko
+             maaf karne ki kripa karengi?
+             </p>
+
+            <div class="buttons">
+
+               <button onclick="forgive()">
+                Jao, Maaf Kiya 😌
+               </button>
+
+               <button class="secondary" id="angryBtn"
+                  onclick="needTime()">
+                Abhi Bhi Gussa Hoon 😤
+               </button>
+
+            </div>
+
+             <p id="response"></p>
+
+        </section>
+
+        <!-- Screen 7: Celebration -->
+        <section class="page">
+
+            <div class="character">🥳</div>
+
+            <h1>Mission Maafi Successful!</h1>
+
+            <p>Devi Ji ki jai ho! 🙏🏻</p>
+
+            <p>
+                Thank you, Madam Ji,
+                iss Admirer ko maaf karne ke liye.
+            </p>
+
+            <p>
+                Agli ride jab aapka mann kare!
+            </p>
+
+            <div class="character">🏍️🧇</div>
+
+            <p>
+                No ginwana. Only ghoomna,
+                khaana aur masti!
+            </p>
+
+            <h2>Dosti Zindabad! 🤝</h2>
+
+            <button onclick="restart()">
+                Replay This Nautanki ↻
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+    <div id="sorryPopup" class="popup-overlay">
+
+    <div class="popup-card">
+
+        <div class="popup-emoji">🥺</div>
+
+        <h2>Pleaseee Madam Ji!</h2>
+
+        <p id="popupMessage"></p>
+
+        <button onclick="closePopup()">
+            Achha Bas Karo 😂
+        </button>
+
+    </div>
+
+</div>
+</body>
+</html>
